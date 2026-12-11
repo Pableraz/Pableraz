@@ -1,77 +1,35 @@
-<div align="center">
+# Hi there! I'm Pablo Morales 👋
 
-# ¡Hola mundo! Soy Pablo Morales 👋
-### Estudiante de Ingeniería Mecatrónica | IoT, Sistemas Embebidos & Edge AI
+### Mechatronics Engineering Student @ UPSIN (9.46 GPA) | Robotics, Embedded Systems, CAD (CSWA 100%) & Industrial Automation
 
-[![Portfolio](https://img.shields.io/badge/Portafolio_Web-Visitar-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pableraz.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jpablo-moralestrd/)
-[![Email](https://img.shields.io/badge/Email-jpablomoralest@icloud.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jpablomoralest@icloud.com)
-
-</div>
+[![Portfolio](https://img.shields.io/badge/Portfolio-pableraz.github.io-0A66C2?style=flat-square&logo=google-chrome&logoColor=white)](https://pableraz.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-jpablo--moralestrd-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jpablo-moralestrd)
+[![Email](https://img.shields.io/badge/Email-jpablomoralest%40icloud.com-EA4335?style=flat-square&logo=apple&logoColor=white)](mailto:jpablomoralest@icloud.com)
 
 ---
 
-### 👨‍💻 Sobre Mí
+## 👨‍💻 About Me
 
-- 🎓 Estudiante de **Ingeniería Mecatrónica** en la **Universidad Politécnica de Sinaloa (UPSIN)**.
-- ⚙️ **Especialización & Certificaciones:** 
-  - **CSWA** en Diseño Mecánico por *Dassault Systèmes* (SOLIDWORKS).
-  - Microcredencial en **Diseño de Sistemas Autónomos No Tripulados (UAS/Drones)** por la *Universidad Carlos III de Madrid (UC3M)*.
-- 🔬 Apasionado por **Sistemas Embebidos**, **IoT**, **Edge AI** y la convergencia entre hardware, firmware e infraestructura (HomeLab/Servidores).
-- 🌐 Idiomas: Español (Nativo) | Inglés (C1 - TOEFL ITP) | Alemán (A2).
-
----
-
-### 🛠️ Stack Tecnológico & Habilidades
-
-<p align="center">
-  <!-- Lenguajes & Firmware -->
-  <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" alt="C"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" alt="C++"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/ESP32_/_ESP--IDF-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP-IDF"/>
-  <img src="https://img.shields.io/badge/FreeRTOS-1D2939?style=flat-square&logo=freertos&logoColor=white" alt="FreeRTOS"/>
-  <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white" alt="Arduino"/>
-</p>
-
-<p align="center">
-  <!-- CAD, Simulación & Control -->
-  <img src="https://img.shields.io/badge/SOLIDWORKS_CSWA-ED1C24?style=flat-square&logo=dassaultsystemes&logoColor=white" alt="SOLIDWORKS"/>
-  <img src="https://img.shields.io/badge/MATLAB_/_Simulink-0076A8?style=flat-square&logo=mathworks&logoColor=white" alt="MATLAB"/>
-  <img src="https://img.shields.io/badge/ArduPilot-1B8A5A?style=flat-square&logo=ardupilot&logoColor=white" alt="ArduPilot"/>
-  <img src="https://img.shields.io/badge/XFLR5-2C3E50?style=flat-square" alt="XFLR5"/>
-</p>
-
-<p align="center">
-  <!-- Infraestructura & DevOps -->
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux"/>
-  <img src="https://img.shields.io/badge/Proxmox_VE-E57000?style=flat-square&logo=proxmox&logoColor=white" alt="Proxmox"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
-</p>
+- 🎓 **Mechatronics Engineering Undergraduate** at *Universidad Politécnica de Sinaloa (UPSIN)* (`9.46 / 10.0 GPA`, expected graduation: Dec. 2028).
+- ⚙️ **Certifications & Credentials:**
+  - **Certified SOLIDWORKS Associate (CSWA)** — *Dassault Systèmes* (`240/240 – 100% Score`, ID: `C-LXVMWC4QYS`)
+  - **Microcredential in Applied Engineering for Unmanned Aerial Systems (UAVs)** — *Universidad Carlos III de Madrid (UC3M)*
+  - **English Proficiency:** C1 Level (`TOEFL ITP: 603 / 677`)
+- 🔬 **Engineering Focus:** Real-time embedded firmware (C/C++), autonomous mobile robotics, electromechanical power & instrumentation systems, parametric 3D CAD, and self-hosted Linux infrastructure.
+- 📍 **Availability:** Seeking a full-time **Engineering Internship (May – August 2027)** — open to relocation across Mexico.
 
 ---
 
-### 🚀 Proyectos Destacados
+## 🛠️ Tech Stack & Tools
 
-<table>
-  <tr>
-    <td width="50%">
-      <h3 align="center">🌐 <a href="https://pableraz.github.io">Personal Portfolio Web</a></h3>
-      <p align="center">Portafolio bilingüe e interactivo desarrollado en Vanilla Web Stack (HTML5/CSS3/JS), con diseño responsivo, dark/light mode y arquitectura ligera.</p>
-      <p align="center">
-        <a href="https://github.com/Pableraz/GitHub-Portfolio"><b>Ver Código del Repo →</b></a>
-      </p>
-    </td>
-    <td width="50%">
-      <h3 align="center">🖥️ <a href="https://pableraz.github.io#projects">High-Performance HomeLab</a></h3>
-      <p align="center">Servidor dedicado para virtualización (Proxmox VE), contenedores Docker, almacenamiento de red y despliegue de entornos de simulación y Edge AI.</p>
-      <p align="center">
-        <a href="https://pableraz.github.io#projects"><b>Ver detalles en Portafolio →</b></a>
-      </p>
-    </td>
-  </tr>
-</table>
+- **Embedded & Programming:** `C` · `C++` · `Python` · `PIC18 (MPLAB X / XC8)` · `ESP32 (ESP-IDF / FreeRTOS)` · `Arduino`
+- **CAD & Simulation:** `SOLIDWORKS` · `MATLAB / Simulink` · `Bambu Studio (FDM 3D Printing)` · `KiCad` · `FluidSIM`
+- **Infrastructure & DevOps:** `Linux (Debian/Ubuntu)` · `Proxmox VE` · `Docker` · `ZFS / OpenMediaVault` · `Git / GitHub`
 
+---
 
-<br/>
+## 🚀 Featured Engineering Projects
+
+- **[Autonomous Soccer Robot (FutBotMX)](https://github.com/Pableraz/FutBotMX-Autonomous-Robot):** Event-driven state machine on `PIC18F46Q10` (`64 MHz`) with `10 ms` Timer0 interrupts, `38 kHz` IR ball tracking, analog line evasion, omni-wheel drive, and opto-isolated solenoid kicker.
+- **[Industrial Instrumentation & Multivariable Control](https://github.com/Pableraz/Industrial_Instrumentation):** C implementations for `4–20 mA` process loops (level, temperature, pressure, flow) and an `ESP32-S3` multivariable control station with a `3.5" TFT` HMI.
+- **[High-Performance HomeLab Infrastructure](https://github.com/Pableraz/high-performance-homelab):** Bare-metal `Proxmox VE` server with `NVIDIA Quadro P620` PCIe passthrough, `OpenMediaVault ZFS` NAS, and a `Raspberry Pi 4B` DNS security node.
