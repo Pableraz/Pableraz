@@ -1,6 +1,6 @@
 # Hi there! I'm Pablo Morales 👋
 
-### Mechatronics Engineering Student @ UPSIN (9.46 GPA) | Robotics, Embedded Systems, CAD (CSWA 100%) & Industrial Automation
+### Mechatronics Engineering Student @ UPSIN | Robotics, Embedded Systems, CAD & Industrial Automation
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-pableraz.github.io-0A66C2?style=flat-square&logo=google-chrome&logoColor=white)](https://pableraz.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-jpablo--moralestrd-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jpablo-moralestrd)
