@@ -10,11 +10,10 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 **Mechatronics Engineering Undergraduate** at *Universidad Politécnica de Sinaloa (UPSIN)* (`9.46 / 10.0 GPA`, expected graduation: Dec. 2028).
+- 🎓 **Mechatronics Engineering Undergraduate** at *Universidad Politécnica de Sinaloa (UPSIN)*.
 - ⚙️ **Certifications & Credentials:**
-  - **Certified SOLIDWORKS Associate (CSWA)** — *Dassault Systèmes* (`240/240 – 100% Score`, ID: `C-LXVMWC4QYS`)
+  - **Certified SOLIDWORKS Associate (CSWA)**
   - **Microcredential in Applied Engineering for Unmanned Aerial Systems (UAVs)** — *Universidad Carlos III de Madrid (UC3M)*
-  - **English Proficiency:** C1 Level (`TOEFL ITP: 603 / 677`)
 - 🔬 **Engineering Focus:** Real-time embedded firmware (C/C++), autonomous mobile robotics, electromechanical power & instrumentation systems, parametric 3D CAD, and self-hosted Linux infrastructure.
 - 📍 **Availability:** Seeking a full-time **Engineering Internship (May – August 2027)** — open to relocation across Mexico.
 
