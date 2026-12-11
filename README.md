@@ -39,7 +39,6 @@
   <img src="https://img.shields.io/badge/SOLIDWORKS_CSWA-ED1C24?style=flat-square&logo=dassaultsystemes&logoColor=white" alt="SOLIDWORKS"/>
   <img src="https://img.shields.io/badge/MATLAB_/_Simulink-0076A8?style=flat-square&logo=mathworks&logoColor=white" alt="MATLAB"/>
   <img src="https://img.shields.io/badge/ArduPilot-1B8A5A?style=flat-square&logo=ardupilot&logoColor=white" alt="ArduPilot"/>
-  <img src="https://img.shields.io/badge/ANSYS_APDL-FFB300?style=flat-square&logo=ansys&logoColor=black" alt="ANSYS"/>
   <img src="https://img.shields.io/badge/XFLR5-2C3E50?style=flat-square" alt="XFLR5"/>
 </p>
 
